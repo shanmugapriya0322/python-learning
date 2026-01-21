@@ -1,0 +1,33 @@
+#1. Create two variables a=10 and b=3. print addition,subtraction,multiplication,division
+
+a=10
+b=3
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+
+#2. use modulus operator, write a program to print remainder when 17is divided by 5
+
+a=17
+b=5
+print(a%b)
+
+#3. Use assignment operator x=5, add 3 to x, multiply x by2 print final value
+x=5
+x+=3
+x*=2
+print(x)
+
+#4. Program to compare two numbers a=7,b=10.print a>b,a==b,a<b
+a=7
+b=10
+print(a>b)
+print(a==b)
+print(a<b)
+
+#5. x= True y=False print x and y, x or y
+x= True 
+y=False
+print (x and y)
+print(x or y)
